@@ -1,0 +1,237 @@
+{
+  "name": "Tulsa",
+  "metadata": {
+    "country": "United States",
+    "codeType": "zip",
+    "description": "Tulsa, Oklahoma metro area neighborhoods by ZIP code"
+  },
+  "grid": {
+    "columns": 8,
+    "rows": 7
+  },
+  "viewBox": {
+    "width": 800,
+    "height": 700,
+    "aspectRatio": 1.143
+  },
+  "squares": [
+    {
+      "id": "sand-springs",
+      "code": "74063",
+      "name": "Sand Springs",
+      "abbreviation": "snds",
+      "x": 2,
+      "y": 2,
+      "irregular": true,
+      "path": "M0 0V100L30 100C40 110 50 110 60 100H100V0Z",
+      "neighborhood": "West Tulsa"
+    },
+    {
+      "id": "town-west",
+      "code": "74107",
+      "name": "Town West",
+      "abbreviation": "twnw",
+      "x": 2,
+      "y": 3,
+      "irregular": true,
+      "path": "M0 0V100H100V25L121 4C140-12 130-24 105 0L60 0C50 10 40 10 30 0Z",
+      "neighborhood": "West Tulsa"
+    },
+    {
+      "id": "tulsa-hills",
+      "code": "74132",
+      "name": "Tulsa Hills",
+      "abbreviation": "trky",
+      "x": 2,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "South Tulsa"
+    },
+    {
+      "id": "jenks",
+      "code": "74037",
+      "name": "Jenks",
+      "abbreviation": "jnks",
+      "x": 2,
+      "y": 5,
+      "irregular": true,
+      "path": "M-.001.454H100V66q1 10 5 18 4 13 17 16H100 0L-.001.454Z",
+      "neighborhood": "South Tulsa"
+    },
+    {
+      "id": "mohawk-park",
+      "code": "74115",
+      "name": "Mohawk Park",
+      "abbreviation": "mwhk",
+      "x": 4,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "North Tulsa"
+    },
+    {
+      "id": "downtown",
+      "code": "74103",
+      "name": "Downtown",
+      "abbreviation": "dwnt",
+      "x": 3,
+      "y": 2,
+      "irregular": true,
+      "path": "M-.001.454 0 95C27 77 36 96 35 99H100V.454H-.001Z",
+      "neighborhood": "Central Tulsa"
+    },
+    {
+      "id": "utica-square",
+      "code": "74152",
+      "name": "Utica Square",
+      "abbreviation": "utcs",
+      "x": 3,
+      "y": 3,
+      "irregular": true,
+      "path": "M100 0V100H0V30L30 0Z",
+      "neighborhood": "Central Tulsa"
+    },
+    {
+      "id": "brookside",
+      "code": "74105",
+      "name": "Brookside",
+      "abbreviation": "brks",
+      "x": 3,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "Central Tulsa"
+    },
+    {
+      "id": "oral-roberts",
+      "code": "74170",
+      "name": "Oral Roberts",
+      "abbreviation": "orbt",
+      "x": 3,
+      "y": 5,
+      "irregular": true,
+      "path": "M-.001.454 0 66C6 90 7 89 24 97c0 1 8 2 24.48 3.333H99.878V.454H-.001Z",
+      "neighborhood": "South Tulsa"
+    },
+    {
+      "id": "owasso",
+      "code": "74055",
+      "name": "Owasso",
+      "abbreviation": "owso",
+      "x": 4,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "North Tulsa"
+    },
+    {
+      "id": "eastland",
+      "code": "74108",
+      "name": "Eastland",
+      "abbreviation": "estl",
+      "x": 5,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "East Tulsa"
+    },
+    {
+      "id": "midtown",
+      "code": "74114",
+      "name": "Midtown",
+      "abbreviation": "midt",
+      "x": 4,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "Central Tulsa"
+    },
+    {
+      "id": "lafortune-park",
+      "code": "74153",
+      "name": "LaFortune Park",
+      "abbreviation": "lfrt",
+      "x": 4,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "East Tulsa"
+    },
+    {
+      "id": "southside",
+      "code": "74011",
+      "name": "Southside",
+      "abbreviation": "sths",
+      "x": 4,
+      "y": 5,
+      "irregular": false,
+      "neighborhood": "South Tulsa"
+    },
+    {
+      "id": "bixby",
+      "code": "74008",
+      "name": "Bixby",
+      "abbreviation": "bxby",
+      "x": 4,
+      "y": 6,
+      "irregular": false,
+      "neighborhood": "South Tulsa"
+    },
+    {
+      "id": "lynn-lane",
+      "code": "74012",
+      "name": "Lynn Lane",
+      "abbreviation": "lynn",
+      "x": 5,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "East Tulsa"
+    },
+    {
+      "id": "broken-arrow",
+      "code": "74014",
+      "name": "Broken Arrow",
+      "abbreviation": "brkn",
+      "x": 5,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "East Tulsa"
+    },
+    {
+      "id": "north-tulsa",
+      "code": "74110",
+      "name": "North Tulsa",
+      "abbreviation": "nrth",
+      "x": 3,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "North Tulsa"
+    },
+    {
+      "id": "mcclure-park",
+      "code": "74112",
+      "name": "McClure Park",
+      "abbreviation": "mclr",
+      "x": 4,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "Central Tulsa"
+    }
+  ],
+  "neighborhoods": [
+    {
+      "name": "North Tulsa",
+      "squareIds": ["owasso", "mohawk-park", "north-tulsa"]
+    },
+    {
+      "name": "West Tulsa",
+      "squareIds": ["sand-springs", "town-west"]
+    },
+    {
+      "name": "Central Tulsa",
+      "squareIds": ["downtown", "utica-square", "brookside", "midtown", "mcclure-park"]
+    },
+    {
+      "name": "East Tulsa",
+      "squareIds": ["eastland", "lafortune-park", "lynn-lane", "broken-arrow"]
+    },
+    {
+      "name": "South Tulsa",
+      "squareIds": ["tulsa-hills", "jenks", "oral-roberts", "southside", "bixby"]
+    }
+  ]
+}

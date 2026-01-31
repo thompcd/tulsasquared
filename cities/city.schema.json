@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "City Squared Cartogram Configuration",
+  "description": "Schema for defining a squared cartogram layout for any city",
+  "type": "object",
+  "required": ["name", "metadata", "grid", "squares", "neighborhoods"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name of the city"
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["country", "codeType"],
+      "properties": {
+        "country": {
+          "type": "string",
+          "description": "Country the city is in"
+        },
+        "codeType": {
+          "type": "string",
+          "description": "What the square codes represent (e.g. 'zip', 'borough', 'arrondissement', 'ward')"
+        },
+        "description": {
+          "type": "string",
+          "description": "Brief description of this city layout"
+        }
+      }
+    },
+    "grid": {
+      "type": "object",
+      "required": ["columns", "rows"],
+      "properties": {
+        "columns": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Number of columns in the grid"
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Number of rows in the grid"
+        }
+      }
+    },
+    "viewBox": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "number",
+          "description": "Default SVG width"
+        },
+        "height": {
+          "type": "number",
+          "description": "Default SVG height"
+        },
+        "aspectRatio": {
+          "type": "number",
+          "description": "Width-to-height ratio (e.g. 1.143 for 8:7)"
+        }
+      }
+    },
+    "squares": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "code", "name", "abbreviation", "x", "y"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Unique kebab-case identifier for the square"
+          },
+          "code": {
+            "type": "string",
+            "description": "Official code (ZIP, borough code, etc.)"
+          },
+          "name": {
+            "type": "string",
+            "description": "Full display name"
+          },
+          "abbreviation": {
+            "type": "string",
+            "description": "Short label for the square"
+          },
+          "x": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Column position (0-indexed)"
+          },
+          "y": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Row position (0-indexed)"
+          },
+          "irregular": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether this square uses a custom SVG path"
+          },
+          "path": {
+            "type": "string",
+            "description": "SVG path d-string for irregular shapes (100x100 unit space)"
+          },
+          "neighborhood": {
+            "type": "string",
+            "description": "Neighborhood grouping label"
+          }
+        }
+      }
+    },
+    "neighborhoods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "squareIds"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Neighborhood group display name"
+          },
+          "squareIds": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Array of square IDs belonging to this neighborhood"
+          }
+        }
+      }
+    }
+  }
+}

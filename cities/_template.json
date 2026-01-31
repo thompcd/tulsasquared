@@ -1,0 +1,46 @@
+{
+  "name": "YOUR_CITY_NAME",
+  "metadata": {
+    "country": "YOUR_COUNTRY",
+    "codeType": "district",
+    "description": "Brief description of what this city layout represents"
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 5
+  },
+  "viewBox": {
+    "width": 600,
+    "height": 500,
+    "aspectRatio": 1.2
+  },
+  "squares": [
+    {
+      "id": "example-square",
+      "code": "DIST01",
+      "name": "Example District",
+      "abbreviation": "exmp",
+      "x": 0,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "Central"
+    },
+    {
+      "id": "irregular-example",
+      "code": "DIST02",
+      "name": "Irregular District",
+      "abbreviation": "ireg",
+      "x": 1,
+      "y": 0,
+      "irregular": true,
+      "path": "M0 0V100H100V0Z",
+      "neighborhood": "Central"
+    }
+  ],
+  "neighborhoods": [
+    {
+      "name": "Central",
+      "squareIds": ["example-square", "irregular-example"]
+    }
+  ]
+}
