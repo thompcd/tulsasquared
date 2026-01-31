@@ -1,0 +1,252 @@
+{
+  "name": "Tokyo",
+  "metadata": {
+    "country": "Japan",
+    "codeType": "ward",
+    "description": "Tokyo special wards (特別区) in a squared cartogram"
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 6
+  },
+  "viewBox": {
+    "width": 600,
+    "height": 600,
+    "aspectRatio": 1.0
+  },
+  "squares": [
+    {
+      "id": "nerima",
+      "code": "TK-176",
+      "name": "練馬区",
+      "abbreviation": "練馬",
+      "x": 1,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "北西部"
+    },
+    {
+      "id": "itabashi",
+      "code": "TK-173",
+      "name": "板橋区",
+      "abbreviation": "板橋",
+      "x": 2,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "北西部"
+    },
+    {
+      "id": "kita",
+      "code": "TK-114",
+      "name": "北区",
+      "abbreviation": "北",
+      "x": 3,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "北部"
+    },
+    {
+      "id": "adachi",
+      "code": "TK-120",
+      "name": "足立区",
+      "abbreviation": "足立",
+      "x": 4,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "北東部"
+    },
+    {
+      "id": "nakano",
+      "code": "TK-164",
+      "name": "中野区",
+      "abbreviation": "中野",
+      "x": 1,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "西部"
+    },
+    {
+      "id": "toshima",
+      "code": "TK-171",
+      "name": "豊島区",
+      "abbreviation": "豊島",
+      "x": 2,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "北西部"
+    },
+    {
+      "id": "bunkyo",
+      "code": "TK-112",
+      "name": "文京区",
+      "abbreviation": "文京",
+      "x": 3,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "中央部"
+    },
+    {
+      "id": "arakawa",
+      "code": "TK-116",
+      "name": "荒川区",
+      "abbreviation": "荒川",
+      "x": 4,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "北東部"
+    },
+    {
+      "id": "katsushika",
+      "code": "TK-124",
+      "name": "葛飾区",
+      "abbreviation": "葛飾",
+      "x": 5,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "北東部"
+    },
+    {
+      "id": "shinjuku",
+      "code": "TK-160",
+      "name": "新宿区",
+      "abbreviation": "新宿",
+      "x": 2,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "中央部"
+    },
+    {
+      "id": "chiyoda",
+      "code": "TK-100",
+      "name": "千代田区",
+      "abbreviation": "千代田",
+      "x": 3,
+      "y": 2,
+      "irregular": true,
+      "path": "M0 0V100H100V0H60L50 15L40 0Z",
+      "neighborhood": "中央部"
+    },
+    {
+      "id": "taito",
+      "code": "TK-110",
+      "name": "台東区",
+      "abbreviation": "台東",
+      "x": 4,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "東部"
+    },
+    {
+      "id": "edogawa",
+      "code": "TK-132",
+      "name": "江戸川区",
+      "abbreviation": "江戸川",
+      "x": 5,
+      "y": 2,
+      "irregular": true,
+      "path": "M0 0V100H80C90 80 100 60 100 40V0Z",
+      "neighborhood": "東部"
+    },
+    {
+      "id": "shibuya",
+      "code": "TK-150",
+      "name": "渋谷区",
+      "abbreviation": "渋谷",
+      "x": 1,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "西部"
+    },
+    {
+      "id": "minato",
+      "code": "TK-105",
+      "name": "港区",
+      "abbreviation": "港",
+      "x": 2,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "中央部"
+    },
+    {
+      "id": "chuo",
+      "code": "TK-103",
+      "name": "中央区",
+      "abbreviation": "中央",
+      "x": 3,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "中央部"
+    },
+    {
+      "id": "koto",
+      "code": "TK-135",
+      "name": "江東区",
+      "abbreviation": "江東",
+      "x": 4,
+      "y": 3,
+      "irregular": false,
+      "neighborhood": "東部"
+    },
+    {
+      "id": "meguro",
+      "code": "TK-153",
+      "name": "目黒区",
+      "abbreviation": "目黒",
+      "x": 1,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "南部"
+    },
+    {
+      "id": "shinagawa",
+      "code": "TK-140",
+      "name": "品川区",
+      "abbreviation": "品川",
+      "x": 2,
+      "y": 4,
+      "irregular": false,
+      "neighborhood": "南部"
+    },
+    {
+      "id": "ota",
+      "code": "TK-143",
+      "name": "大田区",
+      "abbreviation": "大田",
+      "x": 2,
+      "y": 5,
+      "irregular": true,
+      "path": "M0 0V70C0 90 20 100 40 100H100V0Z",
+      "neighborhood": "南部"
+    }
+  ],
+  "neighborhoods": [
+    {
+      "name": "北西部",
+      "squareIds": ["nerima", "itabashi", "toshima"]
+    },
+    {
+      "name": "北部",
+      "squareIds": ["kita"]
+    },
+    {
+      "name": "北東部",
+      "squareIds": ["adachi", "arakawa", "katsushika"]
+    },
+    {
+      "name": "西部",
+      "squareIds": ["nakano", "shibuya"]
+    },
+    {
+      "name": "中央部",
+      "squareIds": ["shinjuku", "chiyoda", "bunkyo", "minato", "chuo"]
+    },
+    {
+      "name": "東部",
+      "squareIds": ["taito", "edogawa", "koto"]
+    },
+    {
+      "name": "南部",
+      "squareIds": ["meguro", "shinagawa", "ota"]
+    }
+  ]
+}

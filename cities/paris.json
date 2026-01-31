@@ -1,0 +1,147 @@
+{
+  "name": "Paris",
+  "metadata": {
+    "country": "France",
+    "codeType": "arrondissement",
+    "description": "Selected Paris arrondissements in a squared cartogram"
+  },
+  "grid": {
+    "columns": 5,
+    "rows": 4
+  },
+  "viewBox": {
+    "width": 500,
+    "height": 400,
+    "aspectRatio": 1.25
+  },
+  "squares": [
+    {
+      "id": "montmartre",
+      "code": "75018",
+      "name": "Montmartre",
+      "abbreviation": "18e",
+      "x": 2,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "Nord"
+    },
+    {
+      "id": "buttes-chaumont",
+      "code": "75019",
+      "name": "Buttes-Chaumont",
+      "abbreviation": "19e",
+      "x": 3,
+      "y": 0,
+      "irregular": false,
+      "neighborhood": "Est"
+    },
+    {
+      "id": "elysee",
+      "code": "75008",
+      "name": "Élysée",
+      "abbreviation": "8e",
+      "x": 1,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "Ouest"
+    },
+    {
+      "id": "louvre",
+      "code": "75001",
+      "name": "Louvre",
+      "abbreviation": "1er",
+      "x": 2,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "Centre"
+    },
+    {
+      "id": "marais",
+      "code": "75004",
+      "name": "Le Marais",
+      "abbreviation": "4e",
+      "x": 3,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "Centre"
+    },
+    {
+      "id": "menilmontant",
+      "code": "75020",
+      "name": "Ménilmontant",
+      "abbreviation": "20e",
+      "x": 4,
+      "y": 1,
+      "irregular": false,
+      "neighborhood": "Est"
+    },
+    {
+      "id": "passy",
+      "code": "75016",
+      "name": "Passy",
+      "abbreviation": "16e",
+      "x": 0,
+      "y": 2,
+      "irregular": true,
+      "path": "M0 30V70C0 90 10 100 30 100H100V0H30C10 0 0 10 0 30Z",
+      "neighborhood": "Ouest"
+    },
+    {
+      "id": "saint-germain",
+      "code": "75006",
+      "name": "Saint-Germain",
+      "abbreviation": "6e",
+      "x": 2,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "Rive Gauche"
+    },
+    {
+      "id": "quartier-latin",
+      "code": "75005",
+      "name": "Quartier Latin",
+      "abbreviation": "5e",
+      "x": 3,
+      "y": 2,
+      "irregular": false,
+      "neighborhood": "Rive Gauche"
+    },
+    {
+      "id": "montparnasse",
+      "code": "75014",
+      "name": "Montparnasse",
+      "abbreviation": "14e",
+      "x": 2,
+      "y": 3,
+      "irregular": true,
+      "path": "M0 0V100H70C90 100 100 90 100 70V0Z",
+      "neighborhood": "Sud"
+    }
+  ],
+  "neighborhoods": [
+    {
+      "name": "Nord",
+      "squareIds": ["montmartre"]
+    },
+    {
+      "name": "Centre",
+      "squareIds": ["louvre", "marais"]
+    },
+    {
+      "name": "Ouest",
+      "squareIds": ["elysee", "passy"]
+    },
+    {
+      "name": "Est",
+      "squareIds": ["buttes-chaumont", "menilmontant"]
+    },
+    {
+      "name": "Rive Gauche",
+      "squareIds": ["saint-germain", "quartier-latin"]
+    },
+    {
+      "name": "Sud",
+      "squareIds": ["montparnasse"]
+    }
+  ]
+}
