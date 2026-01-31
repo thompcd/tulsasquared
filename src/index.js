@@ -1,6 +1,7 @@
 import layout from './ls-layout';
 import path from './ls-path';
 import * as d3 from 'd3-scale';
+import { createCityLayout, bindSquare, applyTheme } from './city-layout';
 
 const lsLookup = layout.reduce((lookup,current)=>{
   lookup[current.code] = current;
@@ -31,8 +32,8 @@ const londonSquared = (userConfig) => {
   config.className = (n) => `${config.classPrefix}-${config.classDict[n]}`;
 
   function rescale(){ // this function is pretty much 100% side effect
-    let availableSize = config.width; 
-    let availableBlocks = 8; 
+    let availableSize = config.width;
+    let availableBlocks = 8;
     if((config.width/config.height) >= (8/7)){
       availableSize = config.height;
       availableBlocks = 7;
@@ -60,12 +61,12 @@ const londonSquared = (userConfig) => {
       .append('clipPath')
         .attr('id', d=>`${config.classPrefix}-mask-${d.code}`)
         .attr('fill','#000');
-    
+
     parent.selectAll('clipPath').filter(d=>d.irregular)
       .append('path')
         .attr('class', config.className('background'))
         .attr('transform', d=>`scale(${config.scaleFactor})`)
-        .attr('d', d=>path[d.code]);      
+        .attr('d', d=>path[d.code]);
 
     parent.selectAll('clipPath').filter(d=>!d.irregular)
       .append('rect')
@@ -190,3 +191,4 @@ const londonSquared = (userConfig) => {
 londonSquared.version = '2.0.0';
 
 export { londonSquared as londonSquared };
+export { createCityLayout, bindSquare, applyTheme };
